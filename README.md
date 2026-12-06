@@ -13,6 +13,7 @@ my daily problems
 | [0152-maximum-product-subarray](https://github.com/joderw01-commits/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/joderw01-commits/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/joderw01-commits/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0560-subarray-sum-equals-k](https://github.com/joderw01-commits/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/joderw01-commits/leetcode/tree/master/0611-valid-triangle-number) |
 | [0643-maximum-average-subarray-i](https://github.com/joderw01-commits/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/joderw01-commits/leetcode/tree/master/0904-fruit-into-baskets) |
@@ -71,6 +72,7 @@ my daily problems
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/joderw01-commits/leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/joderw01-commits/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/joderw01-commits/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Hash Table
 |  |
@@ -80,6 +82,7 @@ my daily problems
 | [0142-linked-list-cycle-ii](https://github.com/joderw01-commits/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/joderw01-commits/leetcode/tree/master/0202-happy-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/joderw01-commits/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0560-subarray-sum-equals-k](https://github.com/joderw01-commits/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/joderw01-commits/leetcode/tree/master/0904-fruit-into-baskets) |
 ## String
 |  |
