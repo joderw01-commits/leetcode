@@ -11,6 +11,7 @@ my daily problems
 | [0053-maximum-subarray](https://github.com/joderw01-commits/leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/joderw01-commits/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/joderw01-commits/leetcode/tree/master/0057-insert-interval) |
+| [0066-plus-one](https://github.com/joderw01-commits/leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/joderw01-commits/leetcode/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/joderw01-commits/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/joderw01-commits/leetcode/tree/master/0209-minimum-size-subarray-sum) |
@@ -121,6 +122,7 @@ my daily problems
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/joderw01-commits/leetcode/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/joderw01-commits/leetcode/tree/master/0202-happy-number) |
 ## Divide and Conquer
 |  |
