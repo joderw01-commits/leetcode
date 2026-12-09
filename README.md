@@ -122,6 +122,7 @@ my daily problems
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/joderw01-commits/leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/joderw01-commits/leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/joderw01-commits/leetcode/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/joderw01-commits/leetcode/tree/master/0202-happy-number) |
