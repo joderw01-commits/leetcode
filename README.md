@@ -132,6 +132,7 @@ my daily problems
 | [0066-plus-one](https://github.com/joderw01-commits/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/joderw01-commits/leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/joderw01-commits/leetcode/tree/master/0202-happy-number) |
+| [2469-convert-the-temperature](https://github.com/joderw01-commits/leetcode/tree/master/2469-convert-the-temperature) |
 ## Divide and Conquer
 |  |
 | ------- |
