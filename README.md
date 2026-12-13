@@ -23,6 +23,7 @@ my daily problems
 | [0724-find-pivot-index](https://github.com/joderw01-commits/leetcode/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/joderw01-commits/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/joderw01-commits/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [0986-interval-list-intersections](https://github.com/joderw01-commits/leetcode/tree/master/0986-interval-list-intersections) |
 | [1004-max-consecutive-ones-iii](https://github.com/joderw01-commits/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/joderw01-commits/leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1480-running-sum-of-1d-array](https://github.com/joderw01-commits/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -41,6 +42,7 @@ my daily problems
 | [0611-valid-triangle-number](https://github.com/joderw01-commits/leetcode/tree/master/0611-valid-triangle-number) |
 | [0876-middle-of-the-linked-list](https://github.com/joderw01-commits/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/joderw01-commits/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [0986-interval-list-intersections](https://github.com/joderw01-commits/leetcode/tree/master/0986-interval-list-intersections) |
 ## Sorting
 |  |
 | ------- |
@@ -153,4 +155,8 @@ my daily problems
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/joderw01-commits/leetcode/tree/master/0070-climbing-stairs) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/joderw01-commits/leetcode/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
