@@ -41,6 +41,7 @@ my daily problems
 | [0202-happy-number](https://github.com/joderw01-commits/leetcode/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/joderw01-commits/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0611-valid-triangle-number](https://github.com/joderw01-commits/leetcode/tree/master/0611-valid-triangle-number) |
+| [0844-backspace-string-compare](https://github.com/joderw01-commits/leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/joderw01-commits/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/joderw01-commits/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [0986-interval-list-intersections](https://github.com/joderw01-commits/leetcode/tree/master/0986-interval-list-intersections) |
@@ -107,6 +108,7 @@ my daily problems
 | [0003-longest-substring-without-repeating-characters](https://github.com/joderw01-commits/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/joderw01-commits/leetcode/tree/master/0020-valid-parentheses) |
 | [0424-longest-repeating-character-replacement](https://github.com/joderw01-commits/leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0844-backspace-string-compare](https://github.com/joderw01-commits/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/joderw01-commits/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/joderw01-commits/leetcode/tree/master/1544-make-the-string-great) |
 ## Linked List
@@ -168,6 +170,7 @@ my daily problems
 | ------- |
 | [0020-valid-parentheses](https://github.com/joderw01-commits/leetcode/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/joderw01-commits/leetcode/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/joderw01-commits/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/joderw01-commits/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/joderw01-commits/leetcode/tree/master/1544-make-the-string-great) |
 ## Bracket Sequences
@@ -178,4 +181,5 @@ my daily problems
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/joderw01-commits/leetcode/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/joderw01-commits/leetcode/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
