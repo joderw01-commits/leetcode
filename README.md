@@ -20,6 +20,7 @@ my daily problems
 | [0560-subarray-sum-equals-k](https://github.com/joderw01-commits/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/joderw01-commits/leetcode/tree/master/0611-valid-triangle-number) |
 | [0643-maximum-average-subarray-i](https://github.com/joderw01-commits/leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/joderw01-commits/leetcode/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/joderw01-commits/leetcode/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/joderw01-commits/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/joderw01-commits/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -165,9 +166,14 @@ my daily problems
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/joderw01-commits/leetcode/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/joderw01-commits/leetcode/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/joderw01-commits/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/joderw01-commits/leetcode/tree/master/0020-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/joderw01-commits/leetcode/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
