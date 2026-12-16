@@ -128,6 +128,7 @@ my daily problems
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/joderw01-commits/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/joderw01-commits/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -140,6 +141,7 @@ my daily problems
 | [0066-plus-one](https://github.com/joderw01-commits/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/joderw01-commits/leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/joderw01-commits/leetcode/tree/master/0202-happy-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/joderw01-commits/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2469-convert-the-temperature](https://github.com/joderw01-commits/leetcode/tree/master/2469-convert-the-temperature) |
 ## Divide and Conquer
 |  |
