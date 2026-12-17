@@ -29,6 +29,7 @@ my daily problems
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/joderw01-commits/leetcode/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1480-running-sum-of-1d-array](https://github.com/joderw01-commits/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/joderw01-commits/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/joderw01-commits/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -143,6 +144,7 @@ my daily problems
 | [0202-happy-number](https://github.com/joderw01-commits/leetcode/tree/master/0202-happy-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/joderw01-commits/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2469-convert-the-temperature](https://github.com/joderw01-commits/leetcode/tree/master/2469-convert-the-temperature) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/joderw01-commits/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Divide and Conquer
 |  |
 | ------- |
