@@ -8,6 +8,7 @@ my daily problems
 | ------- |
 | [0015-3sum](https://github.com/joderw01-commits/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/joderw01-commits/leetcode/tree/master/0016-3sum-closest) |
+| [0027-remove-element](https://github.com/joderw01-commits/leetcode/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/joderw01-commits/leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/joderw01-commits/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/joderw01-commits/leetcode/tree/master/0057-insert-interval) |
@@ -35,6 +36,7 @@ my daily problems
 | ------- |
 | [0015-3sum](https://github.com/joderw01-commits/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/joderw01-commits/leetcode/tree/master/0016-3sum-closest) |
+| [0027-remove-element](https://github.com/joderw01-commits/leetcode/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/joderw01-commits/leetcode/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/joderw01-commits/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/joderw01-commits/leetcode/tree/master/0142-linked-list-cycle-ii) |
